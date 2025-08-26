@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">SMR_Xit</string>
+    <string name="register_heading">
+    Create a account as a <font color='#fdc700'>Student</font>
+
+</string>
+    <string name="wannalogin">
+        Already have an account?
+ <font color='#f7b30a'> Login</font>
+
+</string>
+    <string name="wannaregister">
+        Want a account?
+ <font color='#f7b30a'> Register</font>
+</string>
+
+    <string name="asstudent">
+        Sign in as
+ <font color='#f7b30a'>Student</font>
+
+</string>
+
+    <string name="aswarden">
+        Sign in as
+ <font color='#f7b30a'>Warden</font>
+
+</string>
+
+    <string name="asgatekeeper">
+        Sign in as
+ <font color='#f7b30a'>GateKeeper</font>
+
+</string>
+</resources>
